@@ -1,0 +1,5 @@
+window_days,events,stop_pct,cost_multiplier,baseline_mean_R,partial_trailing_mean_R,partial_exits
+180,135,5,1,-0.07633,-0.07770,9
+180,135,10,1,-0.03879,-0.03879,0
+180,135,20,1,-0.02059,-0.02059,0
+180,135,20,2,-0.03469,-0.03469,0
